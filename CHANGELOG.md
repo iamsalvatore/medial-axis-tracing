@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Change the title of the citation and the documentation. The DOI is the same.
+- Rename the GitHub repository to `medial-axis-tracing`. The Python package keeps its name.
+
 ## 0.3.0 (23 December 2026)
 
 - Compute exact distances in groups of triangles. Without a GPU, loading the example tree takes 4
